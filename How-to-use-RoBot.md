@@ -6,7 +6,7 @@ There are 2 parts to RoBot, one being the controller and the other being the plu
 
 To setup the controller script, you must first import the RoBot controller.
 ```lua
-local RoBot = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/RoBot.lua"))()
+local RoBot = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/Controller.lua"))()
 ```
 After this is done, you next have to create a global config variable. This config contains two required variables. One is `prefix` and the other is `plugins`.  Note that plugins might require you to include other variables, so make sure you know how any given plugin works.
 
@@ -17,7 +17,7 @@ Once you have finished setting everything up, you can then call `RoBot.start()` 
 
 Here is an example of what your controller script could look like.
 ```lua
-local RoBot = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/RoBot.lua"))()
+local RoBot = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/Controller.lua"))()
 
 _G.RBCONFIG = {
     prefix = "!",
