@@ -6,4 +6,4 @@ RoBot is a Roblox framework for making client-sided chatbots. Be aware that this
 > As with RoBot, the wiki is also work in progress!
 
 ## How RoBot works
-There are two parts to RoBot, one being the controller and the other being the modules. The controller combines all the declared modules and provides the actual functionality. Meanwhile, the modules tell the controller what to do.
+There are two parts to RoBot, one being the controller and the other being the plugins. The controller combines all the declared plugins and provides the actual functionality. Meanwhile, the plugins tell the controller what to do.
