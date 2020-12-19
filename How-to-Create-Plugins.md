@@ -24,6 +24,17 @@ _G.RBCONFIG = {
     plugins = {plugin}
 }
 ```
+
+## Utility Functions
+### :Chat(message, target="All")
+The `:Chat` function sends `message` in the chat. The `target` variable defaults to "All".
+
+### :HttpGet(url, parseJSON=false)
+The `:HttpGet` makes a GET request to the given url. `parseJSON`, when set to true, will parse the string to a table in which you can read from. This variable defaults to false.
+
+### :JoinString(string, separator=" ")
+The `:JoinString` function joins a list of strings into one, separated by the `separator`, which defaults to a space.
+
 ## Examples
 ```lua
 local framework = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/PluginFramework.lua"))()
@@ -33,7 +44,7 @@ local utils = plugin:utils()
 plugin:ChatCommand(
 	{"random"},
 	function()
-		utils:chat("hello")
+		utils:Chat("hello")
 	end
 )
 
@@ -52,7 +63,7 @@ local utils = exampleplugin:utils()
 exampleplugin:ChatCommand(
 	{"hello"},
 	function()
-		utils:chat("hello")
+		utils:Chat("hello")
 	end
 )
 
