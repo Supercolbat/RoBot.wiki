@@ -1,5 +1,3 @@
-
-
 # How to Create Plugins
 
 To make a plugin, the first thing you need to do is import the plugin framework and create a new plugin.
@@ -26,14 +24,14 @@ _G.RBCONFIG = {
 ```
 
 ## Utility Functions
-### :Chat(message, target="All")
-The `:Chat` function sends `message` in the chat. The `target` variable defaults to "All".
+### :Chat (message, *target*)
+Sends `message` in the chat to the given target. `target` defaults to `"All"`
 
-### :HttpGet(url, parseJSON=false)
-The `:HttpGet` makes a GET request to the given url. `parseJSON`, when set to true, will parse the string to a table in which you can read from. This variable defaults to false.
+### :HttpGet (url, *parseJSON*)
+Makes a GET request to the given url. `parseJSON`, when set to true, will parse the string to a table in which you can read from. `parseJSON` defaults to `false`
 
-### :JoinString(string, separator=" ")
-The `:JoinString` function joins a list of strings into one, separated by the `separator`, which defaults to a space.
+### :JoinList (list, *separator*)
+Joins a list of strings into one, each element being separated by `separator`, which defaults to `" "`.
 
 ## Examples
 ```lua
