@@ -13,7 +13,7 @@ After this is done, you next have to create a global config variable. This confi
 Inside the plugins variable, you include all the plugins that you want the controller to use. You can either list a URL or a table.
 > If you want to include the plugin in the same script, then you can declare the plugin first, then add the table name to `plugins`.
 
-Once you have finished setting everything up, you can then call `RoBot.start()` to run the bot.
+Once you have finished setting everything up, you can then call `RoBot:start()` to run the bot.
 
 Here is an example of what your controller script could look like.
 ```lua
@@ -24,5 +24,5 @@ _G.RBCONFIG = {
     plugins = {"https://www.example.com/plugin.lua"}
 }
 
-RoBot.start()
+RoBot:start()
 ```
