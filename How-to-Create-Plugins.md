@@ -36,7 +36,7 @@ Joins a list of strings into one, each element being separated by `separator`, w
 ## Examples
 ```lua
 local framework = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/PluginFramework.lua"))()
-local plugin = PluginFramework:NewPlugin()
+local plugin = framework:NewPlugin()
 local utils = plugin:utils()
 
 plugin:ChatCommand(
@@ -55,7 +55,7 @@ return plugin
 local RoBot = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/Controller.lua"))()
 local framework = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/PluginFramework.lua"))()
 
-local exampleplugin = PluginFramework:NewPlugin()
+local exampleplugin = framework:NewPlugin()
 local utils = exampleplugin:utils()
 
 exampleplugin:ChatCommand(
