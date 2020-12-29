@@ -59,13 +59,13 @@ local exampleplugin = PluginFramework:NewPlugin()
 local utils = exampleplugin:utils()
 
 exampleplugin:ChatCommand(
-	{"hello"},
-	function()
-		utils:Chat("hello")
-	end
+    {"hello"},
+    function()
+        utils:Chat("hello")
+    end
 )
 
-_G.RB_CONFIG = {
+_G.RBCONFIG = {
     prefix=";",
     plugins={exampleplugin}
 }
