@@ -40,10 +40,10 @@ local plugin = framework:NewPlugin()
 local utils = plugin:utils()
 
 plugin:ChatCommand(
-	{"random"},
-	function()
-		utils:Chat("hello")
-	end
+    {"random"},
+    function()
+        utils:Chat("hello")
+    end
 )
 
 return plugin
