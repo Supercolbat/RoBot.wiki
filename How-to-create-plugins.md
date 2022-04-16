@@ -1,5 +1,3 @@
-# How to create plugins
-
 To make a plugin, the first thing you need to do is import the plugin framework and create a new plugin.
 ```lua
 local framework = loadstring(game:HttpGet("https://raw.githubusercontent.com/Supercolbat/RoBot/master/PluginFramework.lua"))()
